@@ -1,9 +1,12 @@
+# students/urls.py
+
 from django.urls import path
 from . import views
 
 urlpatterns = [
     path('', views.student_list, name='student_list'),
-    path('add/', views.student_add, name='student_add'),
-    path('edit/<int:pk>/', views.student_edit, name='student_edit'),
-    path('delete/<int:pk>/', views.student_delete, name='student_delete'),
+    path('add/', views.student_add_ajax, name='student_add_ajax'),
+    path('edit/<int:pk>/', views.student_edit_ajax, name='student_edit_ajax'),
+    path('get-student/<int:pk>/', views.get_student, name='get_student'),
+    path('delete/<int:pk>/', views.student_delete_ajax, name='student_delete_ajax'),
 ]
