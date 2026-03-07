@@ -21,7 +21,6 @@ hyperframe==5.2.0
 idna==2.10
 jiter==0.12.0
 mysqlclient==2.2.7
-openai==2.14.0
 pydantic==2.12.5
 pydantic_core==2.41.5
 requests==2.32.5
